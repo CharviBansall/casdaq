@@ -1,4 +1,6 @@
-# CASDAQ Landing Page
+# CASDAQ
+
+**nasdaq for creators**
 
 A minimalistic landing page for CASDAQ - a financial market for investing in content creators and coins.
 
@@ -38,7 +40,6 @@ src/
 ├── components/
 │   ├── Hero.jsx          # Hero section with main CTA
 │   ├── HowItWorks.jsx    # 3-step explanation section
-│   ├── WaitlistForm.jsx  # Email signup modal
 │   └── Footer.jsx        # Footer with links
 ├── App.jsx               # Main app component
 ├── index.css             # Global styles with Tailwind
