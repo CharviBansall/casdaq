@@ -1,0 +1,23 @@
+@import "tailwindcss";
+
+/* stylelint-disable-next-line */
+@theme {
+  --color-primary: #0066FF;
+  --color-primary-dark: #0052CC;
+  --color-dark: #0A0A0A;
+  --color-dark-light: #1A1A1A;
+  --color-dark-lighter: #2A2A2A;
+}
+
+@layer base {
+  body {
+    background-color: var(--color-dark);
+    color: white;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+  
+  * {
+    box-sizing: border-box;
+  }
+}
